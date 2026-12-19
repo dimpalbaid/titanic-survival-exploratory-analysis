@@ -1,4 +1,4 @@
-Titanic Data Analysis & Imputation Project
+Titanic Data Analysis & Imputation Project - 
 This notebook performs Exploratory Data Analysis (EDA) and data cleaning/imputation on the classic Titanic Dataset to uncover insights into passenger survival and prepare the dataset for predictive modeling.
 
 📋 Table of Contents
