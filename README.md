@@ -1,12 +1,15 @@
 Titanic Data Analysis & Imputation Project - 
+
 This notebook performs Exploratory Data Analysis (EDA) and data cleaning/imputation on the classic Titanic Dataset to uncover insights into passenger survival and prepare the dataset for predictive modeling.
 
 📋 Table of Contents - 
+
 Objective
 Dataset Overview
 Key Insights & Exploratory Data Analysis
 Imputation Strategies
 Final Cleaned Dataset
+
 🎯 Objective - 
 The goal of this project is to explore the demographics and travel details of the passengers on the Titanic, analyze how these factors correlate with survival rates, handle missing values effectively, and prepare a finalized dataset for machine learning models.
 
@@ -17,6 +20,7 @@ Missing Values Identified:
 Age: 177 missing values (handled via random sample imputation).
 Cabin: 687 missing values (highly missing; dropped in the finalized DataFrame).
 Embarked: 2 missing values.
+
 📈 Key Insights & Exploratory Data Analysis - 
 1. Age vs Survival
 Younger passengers (particularly children) and young adults had different survival rates compared to older individuals.
@@ -29,6 +33,8 @@ The number of surviving female passengers is almost double that of their male co
 4. Fare Distribution
 Highly Right-Skewed: The vast majority of passengers paid cheap, economy-class ticket fares concentrated below 50.
 Presence of Outliers: A few luxury first-class passengers paid extremely high premium fares extending past 200, with a maximum outlier exceeding 500.
+
+
 🛠️ Imputation Strategies - 
 Age Imputation via Random Sampling: To fill the 177 missing values in Age without distorting the natural variance of the population, we implemented a custom random sample imputation function.
 
@@ -36,6 +42,8 @@ Comparing the Kernel Density Estimate (KDE) plots between the original Age (Stan
 Fare Imputation:
 
 Any missing fare values were filled with the median fare of 14.45 to ensure stability against skewed outliers.
+
+
 🧹 Final Cleaned Dataset - 
 The final processed dataset is stored under the variable final_df.
 
